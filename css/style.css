@@ -1,0 +1,35 @@
+html {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 56px;
+}
+
+.ecran {
+  min-height: calc(100svh - 56px);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ gap: 5vh;               /* l'espace entre les textes */
+padding: 13vh 50px 0;   /* 13vh = l'espace en haut */
+  text-align: center;
+  color: white;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("/img/accueil.jpg") center/cover;
+}
+.ecran h1, .ecran .h1,
+.ecran h2,
+.ecran .h2 {
+  color: #B6AC97;
+}
+
+.suite {
+  margin: auto 0 0;
+  color: #B6AC97;
+}
+.suite::after {
+  content: "◆";
+  display: block;
+  height: 60px;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  background: linear-gradient(#B6AC97, #B6AC97) center bottom/3px 65% no-repeat;
+}

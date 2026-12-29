@@ -10,14 +10,49 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/scss/main.css" />
+    <link rel="stylesheet" href="/css/style.css" />
     <title>Document</title>
   </head>
   <body>
-    <header>Header</header>
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+          <a class="navbar-brand text-secondary" href="/">Quai Antique</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Ouvrir le menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="/">Accueil</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="/galerie">Galerie</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/carte">La carte</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/reservations">Réservations</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/connexion">Connexion</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
     <main id="main-page">
       <!-- Le contenu de la page est injecté ici -->
     </main>
-    <footer>Ceci est le footer</footer>
+
     <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script type="module" src="./Router/Router.js"></script>
   </body>

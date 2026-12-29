@@ -1,2 +1,39 @@
  @import url("/node_modules/bootstrap-icons/font/bootstrap-icons.css");
 @import 'custom';
+
+html {
+  scroll-snap-type: y mandatory;
+  scroll-padding-top: 56px;
+}
+
+.ecran {
+  min-height: calc(100svh - 56px);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 80px 50px 0;
+  text-align: center;
+  color: white;
+  background: linear-gradient(rgb(0 0 0 / 40%), rgb(0 0 0 / 40%)), url("/img/accueil.jpg") center / cover;
+
+  h1,
+  h2 {
+    color: $secondary;
+  }
+}
+
+.suite {
+  margin: auto 0 0;
+  color: $secondary;
+
+  &::after {
+    content: "◆";
+    display: block;
+    height: 60px;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    background: linear-gradient($secondary, $secondary) center bottom / 3px 65% no-repeat;
+  }
+}
